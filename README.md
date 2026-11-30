@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0088-merge-sorted-array) |
 | [0238-product-of-array-except-self](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0238-product-of-array-except-self) |
+| [0334-increasing-triplet-subsequence](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0605-can-place-flowers) |
 | [0835-image-overlap](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1254-number-of-closed-islands) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0605-can-place-flowers) |
 | [0678-valid-parenthesis-string](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -381,4 +383,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1071-greatest-common-divisor-of-strings) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
