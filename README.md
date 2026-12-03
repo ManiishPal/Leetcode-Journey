@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0032-longest-valid-parentheses) |
+| [0392-is-subsequence](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0392-is-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0678-valid-parenthesis-string) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0443-string-compression) |
 | [1768-merge-strings-alternately](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1768-merge-strings-alternately) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ManiishPal/Leetcode-Journey/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0151-reverse-words-in-a-string) |
 | [0301-remove-invalid-parentheses](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0301-remove-invalid-parentheses) |
 | [0345-reverse-vowels-of-a-string](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0443-string-compression) |
 | [0678-valid-parenthesis-string](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0856-score-of-parentheses) |
