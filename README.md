@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0334-increasing-triplet-subsequence](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0643-maximum-average-subarray-i) |
+| [0724-find-pivot-index](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0724-find-pivot-index) |
 | [0835-image-overlap](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0835-image-overlap) |
 | [1004-max-consecutive-ones-iii](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1004-max-consecutive-ones-iii) |
 | [1254-number-of-closed-islands](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1254-number-of-closed-islands) |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0238-product-of-array-except-self) |
+| [0724-find-pivot-index](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1004-max-consecutive-ones-iii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
