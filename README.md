@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0724-find-pivot-index) |
+| [0735-asteroid-collision](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0735-asteroid-collision) |
 | [0835-image-overlap](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0835-image-overlap) |
 | [1004-max-consecutive-ones-iii](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1004-max-consecutive-ones-iii) |
 | [1207-unique-number-of-occurrences](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1207-unique-number-of-occurrences) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0735-asteroid-collision) |
 | [1929-concatenation-of-array](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1929-concatenation-of-array) |
 | [2352-equal-row-and-column-pairs](https://github.com/ManiishPal/Leetcode-Journey/tree/master/2352-equal-row-and-column-pairs) |
 | [2390-removing-stars-from-a-string](https://github.com/ManiishPal/Leetcode-Journey/tree/master/2390-removing-stars-from-a-string) |
@@ -285,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0678-valid-parenthesis-string) |
+| [0735-asteroid-collision](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0735-asteroid-collision) |
 | [0856-score-of-parentheses](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1021-remove-outermost-parentheses) |
