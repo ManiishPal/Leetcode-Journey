@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0437-path-sum-iii](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0437-path-sum-iii) |
 | [0872-leaf-similar-trees](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0872-leaf-similar-trees) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ManiishPal/Leetcode-Journey/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0437-path-sum-iii](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0437-path-sum-iii) |
 | [0872-leaf-similar-trees](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0872-leaf-similar-trees) |
 | [1254-number-of-closed-islands](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1254-number-of-closed-islands) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ManiishPal/Leetcode-Journey/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ManiishPal/Leetcode-Journey/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0437-path-sum-iii](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0437-path-sum-iii) |
 | [0872-leaf-similar-trees](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0872-leaf-similar-trees) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ManiishPal/Leetcode-Journey/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -140,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0032-longest-valid-parentheses) |
 | [0392-is-subsequence](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0392-is-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0678-valid-parenthesis-string) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -480,4 +484,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0328-odd-even-linked-list](https://github.com/ManiishPal/Leetcode-Journey/tree/master/0328-odd-even-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ManiishPal/Leetcode-Journey/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ManiishPal/Leetcode-Journey/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+## DP on Trees
+|  |
+| ------- |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/ManiishPal/Leetcode-Journey/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 <!---LeetCode Topics End-->
